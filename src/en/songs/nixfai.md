@@ -10,14 +10,14 @@ I'm hungry, hungry, hungry, hungry, hungryyyyy!
 I push the button, see,
 a chubby lady comes for me
 and tells the kids:
-nix food!
+nix fai (food)!
 
 ## Verse 2
 I'm hungry, hungry, hungry, hungry
 my tummy's round and tight
 like a balloon, but slight,
 and tells the kids:
-nix food!
+nix fai (food)!
 
 ## Bridge
 I'm hungry, hungry, hungry, hungry
@@ -39,4 +39,4 @@ like a balloon, but slight,
 and farts on all the kids
 
 ## All together
-Nix food!
+Nix fai (food)!

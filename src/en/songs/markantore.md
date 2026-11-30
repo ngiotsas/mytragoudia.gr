@@ -9,14 +9,14 @@ translated: true
 ## Chorus
 Markantore *(clap clap)*
 Markantore, espresso
-Turkish lira, Turkish lira, Turkish lira
+Turkish lyri, Turkish lyri, Turkish lyri
 Markantore, Markantore
 if you're Turkish, say so
 I'm heeeeere…
 
 Markantore *(clap clap)*
 Markantore, espresso
-Turkish lira, Turkish lira, Turkish lira
+Turkish lyri, Turkish lyri, Turkish lyri
 Markantore, Markantore
 if you're Turkish, say so
 I'm here…
