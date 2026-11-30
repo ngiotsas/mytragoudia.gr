@@ -1,10 +1,11 @@
 ---
 layout: base.njk
 ---
+{%- set t = i18n[locale] %}
 <section class="wrap page-head">
-<p class="eyebrow"><a href="/lyrics/">Στίχοι</a> / {{ title }}</p>
+<p class="eyebrow"><a href="{{ t.lyricsUrl }}">{{ t.lyrics }}</a> / {{ title }}</p>
 <h1 class="song-title">{{ title }}</h1>
-<p class="mono small muted">{% if subtitle %}{{ subtitle }} · {% endif %}Lyrics · {{ site.name }}</p>
+<p class="mono small muted">{% if subtitle %}{{ subtitle }} · {% endif %}{% if translated %}{{ t.translated }} · {% endif %}Lyrics · {{ site.name }}</p>
 </section>
 <section class="wrap">
 <div class="lyrics"{% if lang %} lang="{{ lang }}"{% endif %}>
@@ -13,13 +14,13 @@ layout: base.njk
 {%- if audio %}
 <div class="player" data-player>
 <audio src="{{ audio }}" preload="metadata"></audio>
-<button class="player-btn" type="button" aria-label="Αναπαραγωγή" data-play>
+<button class="player-btn" type="button" aria-label="{{ t.play }}" data-play>
 <svg class="i-play" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
 <svg class="i-pause" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
 </button>
 <div class="player-main">
-<span class="mono small">Άκου το τραγούδι</span>
-<input class="player-seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Θέση" data-seek>
+<span class="mono small">{{ t.listen }}</span>
+<input class="player-seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="{{ t.seek }}" data-seek>
 </div>
 <span class="mono small player-time" data-time>0:00</span>
 </div>
@@ -35,8 +36,8 @@ layout: base.njk
     time.textContent = fmt(a.currentTime) + " / " + fmt(d);
   }
   btn.addEventListener("click", function () { a.paused ? a.play() : a.pause(); });
-  a.addEventListener("play", function () { box.classList.add("is-playing"); btn.setAttribute("aria-label", "Παύση"); });
-  a.addEventListener("pause", function () { box.classList.remove("is-playing"); btn.setAttribute("aria-label", "Αναπαραγωγή"); });
+  a.addEventListener("play", function () { box.classList.add("is-playing"); btn.setAttribute("aria-label", "{{ t.pause }}"); });
+  a.addEventListener("pause", function () { box.classList.remove("is-playing"); btn.setAttribute("aria-label", "{{ t.play }}"); });
   a.addEventListener("timeupdate", show);
   a.addEventListener("loadedmetadata", show);
   a.addEventListener("ended", function () { a.currentTime = 0; show(); });
@@ -44,5 +45,5 @@ layout: base.njk
 })();
 </script>
 {%- endif %}
-<p class="back"><a href="/lyrics/">← Όλοι οι στίχοι</a></p>
+<p class="back"><a href="{{ t.lyricsUrl }}">{{ t.allLyrics }}</a></p>
 </section>

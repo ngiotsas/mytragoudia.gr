@@ -1,0 +1,9 @@
+{
+  "layout": "song.njk",
+  "tags": "enSongs",
+  "permalink": "/en/lyrics/{{ page.fileSlug }}/",
+  "eleventyComputed": {
+    "pageTitle": "Lyrics - {{ title }}",
+    "description": "Lyrics for {{ title }}."
+  }
+}

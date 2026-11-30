@@ -1,10 +1,13 @@
+{%- set t = i18n[locale] -%}
 <!DOCTYPE html>
-<html lang="el">
+<html lang="{{ locale }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{% if pageTitle %}{{ pageTitle }} | {{ site.name }}{% else %}{{ site.name }}{% endif %}</title>
-<meta name="description" content="{{ description or site.tagline }}">
+<meta name="description" content="{{ description or t.tagline }}">
+<link rel="alternate" hreflang="{{ locale }}" href="{{ site.url }}{{ page.url }}">
+<link rel="alternate" hreflang="{{ t.switchLang }}" href="{{ site.url }}{{ page.url | altUrl(locale) }}">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/assets/icon-512.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -16,17 +19,18 @@
 </head>
 <body>
 <header class="site-head"><div class="wrap head-row">
-<a class="logo" href="/"><img class="logo-mark" src="/assets/apple-touch-icon.png" alt="" width="40" height="40">MyTragoudia<span>.GR</span></a>
-<nav aria-label="Κύρια πλοήγηση">
-{%- for item in site.nav %}<a href="{{ item.url }}"{% if item.url | isActive(page.url) %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor -%}
+<a class="logo" href="{{ t.home }}"><img class="logo-mark" src="/assets/apple-touch-icon.png" alt="" width="40" height="40">MyTragoudia<span>.GR</span></a>
+<nav aria-label="{{ t.mainNav }}">
+{%- for item in t.nav %}<a href="{{ item.url }}"{% if item.url | isActive(page.url) %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor -%}
+<a class="lang-switch" href="{{ page.url | altUrl(locale) }}" hreflang="{{ t.switchLang }}" lang="{{ t.switchLang }}" aria-label="{{ t.switchLabel }}">{{ t.switchText }}</a>
 </nav></div></header>
 <main>
 {{ content | safe }}
 </main>
 <footer class="site-foot"><div class="wrap foot-row">
-<p><strong>{{ site.name }}</strong><br>{{ site.tagline }}</p>
-<nav aria-label="Υποσέλιδο">{% for item in site.nav %}<a href="{{ item.url }}">{{ item.label }}</a>{% endfor %}</nav>
-<p class="foot-meta"><a class="foot-yt" href="{{ site.youtube.url }}" target="_blank" rel="noopener">YouTube {{ site.youtube.handle }}</a><a class="small" href="/privacy/">Απόρρητο</a><a class="small" href="/accessibility/">Προσβασιμότητα</a><span class="mono small">© {% year %} mytragoudia.gr</span></p></div></footer>
-<script src="https://cdn.jsdelivr.net/npm/sienna-accessibility@2.2.333/dist/sienna.min.js" data-asw-lang="el" defer></script>
+<p><strong>{{ site.name }}</strong><br>{{ t.tagline }}</p>
+<nav aria-label="{{ t.footNav }}">{% for item in t.nav %}<a href="{{ item.url }}">{{ item.label }}</a>{% endfor %}</nav>
+<p class="foot-meta"><a class="foot-yt" href="{{ site.youtube.url }}" target="_blank" rel="noopener">YouTube {{ site.youtube.handle }}</a><a class="small" href="{{ t.privacyUrl }}">{{ t.privacy }}</a><a class="small" href="{{ t.accessibilityUrl }}">{{ t.accessibility }}</a><span class="mono small">© {% year %} mytragoudia.gr</span></p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/sienna-accessibility@2.2.333/dist/sienna.min.js" data-asw-lang="{{ locale }}" defer></script>
 </body>
 </html>

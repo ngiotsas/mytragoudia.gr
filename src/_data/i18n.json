@@ -1,0 +1,56 @@
+{
+  "el": {
+    "tagline": "Λίγοι φίλοι, ένα laptop και πολλή αγάπη για τη μουσική.",
+    "home": "/",
+    "nav": [
+      { "url": "/", "label": "Αρχική" },
+      { "url": "/about/", "label": "Σχετικά" },
+      { "url": "/lyrics/", "label": "Στίχοι" },
+      { "url": "/contact/", "label": "Επικοινωνία" }
+    ],
+    "mainNav": "Κύρια πλοήγηση",
+    "footNav": "Υποσέλιδο",
+    "privacy": "Απόρρητο",
+    "privacyUrl": "/privacy/",
+    "accessibility": "Προσβασιμότητα",
+    "accessibilityUrl": "/accessibility/",
+    "switchText": "EN",
+    "switchLabel": "English version",
+    "switchLang": "en",
+    "lyrics": "Στίχοι",
+    "lyricsUrl": "/lyrics/",
+    "allLyrics": "← Όλοι οι στίχοι",
+    "translated": "",
+    "listen": "Άκου το τραγούδι",
+    "play": "Αναπαραγωγή",
+    "pause": "Παύση",
+    "seek": "Θέση"
+  },
+  "en": {
+    "tagline": "A few friends, one laptop and a lot of love for music.",
+    "home": "/en/",
+    "nav": [
+      { "url": "/en/", "label": "Home" },
+      { "url": "/en/about/", "label": "About" },
+      { "url": "/en/lyrics/", "label": "Lyrics" },
+      { "url": "/en/contact/", "label": "Contact" }
+    ],
+    "mainNav": "Main navigation",
+    "footNav": "Footer",
+    "privacy": "Privacy",
+    "privacyUrl": "/en/privacy/",
+    "accessibility": "Accessibility",
+    "accessibilityUrl": "/en/accessibility/",
+    "switchText": "ΕΛ",
+    "switchLabel": "Ελληνική έκδοση",
+    "switchLang": "el",
+    "lyrics": "Lyrics",
+    "lyricsUrl": "/en/lyrics/",
+    "allLyrics": "← All lyrics",
+    "translated": "Singable English translation",
+    "listen": "Listen to the song",
+    "play": "Play",
+    "pause": "Pause",
+    "seek": "Position"
+  }
+}

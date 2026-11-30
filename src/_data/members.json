@@ -4,14 +4,24 @@
     "roles": [
       "Owner"
     ],
-    "bio": "Ο Αχιλλέας, ένας από τους owners της MyTragoudia.GR, έφτιαξε μαζί με τον άλλον Αχιλλέα το <strong>πρώτο</strong> τραγούδι και όλο το «vibe»."
+    "bio": "Ο Αχιλλέας, ένας από τους owners της MyTragoudia.GR, έφτιαξε μαζί με τον άλλον Αχιλλέα το <strong>πρώτο</strong> τραγούδι και όλο το «vibe».",
+    "name_en": "Achilleas A",
+    "roles_en": [
+      "Owner"
+    ],
+    "bio_en": "Achilleas, one of the owners of MyTragoudia.GR, made the <strong>first</strong> song together with the other Achilleas, and set the whole “vibe”."
   },
   {
     "name": "Αχιλλέας Β",
     "roles": [
       "Owner"
     ],
-    "bio": "Ο Αχιλλέας, ένας από τους owners της MyTragoudia.GR, έφτιαξε μαζί με τον άλλον Αχιλλέα το <strong>πρώτο</strong> τραγούδι και όλο το «vibe»."
+    "bio": "Ο Αχιλλέας, ένας από τους owners της MyTragoudia.GR, έφτιαξε μαζί με τον άλλον Αχιλλέα το <strong>πρώτο</strong> τραγούδι και όλο το «vibe».",
+    "name_en": "Achilleas B",
+    "roles_en": [
+      "Owner"
+    ],
+    "bio_en": "Achilleas, one of the owners of MyTragoudia.GR, made the <strong>first</strong> song together with the other Achilleas, and set the whole “vibe”."
   },
   {
     "name": "Θανάσης",
@@ -19,7 +29,13 @@
       "Μέλος",
       "Στιχουργός"
     ],
-    "bio": "Ο Θανάσης είναι ο στιχουργός της MyTragoudia.GR. Φυσικά, δεν είναι ο μόνος που γράφει τα τραγούδια."
+    "bio": "Ο Θανάσης είναι ο στιχουργός της MyTragoudia.GR. Φυσικά, δεν είναι ο μόνος που γράφει τα τραγούδια.",
+    "name_en": "Thanasis",
+    "roles_en": [
+      "Member",
+      "Lyricist"
+    ],
+    "bio_en": "Thanasis is the lyricist of MyTragoudia.GR. Of course, he’s not the only one who writes the songs."
   },
   {
     "name": "Nikos",
@@ -27,7 +43,13 @@
       "Μέλος",
       "Τεχνικός IT"
     ],
-    "bio": "Ο Nikos, από την <a href=\"https://giotsastech.com\" target=\"_blank\" rel=\"noopener\">GiotsasTech</a>, είναι ο web developer, ο designer και ο άνθρωπος του IT της MyTragoudia.GR. Καμιά φορά φτιάχνει και βίντεο."
+    "bio": "Ο Nikos, από την <a href=\"https://giotsastech.com\" target=\"_blank\" rel=\"noopener\">GiotsasTech</a>, είναι ο web developer, ο designer και ο άνθρωπος του IT της MyTragoudia.GR. Καμιά φορά φτιάχνει και βίντεο.",
+    "name_en": "Nikos",
+    "roles_en": [
+      "Member",
+      "IT"
+    ],
+    "bio_en": "Nikos, from <a href=\"https://giotsastech.com\" target=\"_blank\" rel=\"noopener\">GiotsasTech</a>, is the web developer, the designer and the IT person of MyTragoudia.GR. Sometimes he makes videos too."
   },
   {
     "name": "Περσέας",
@@ -35,13 +57,24 @@
       "Μέλος",
       "Βίντεο & Marketing"
     ],
-    "bio": "Ο Περσέας φτιάχνει τα βίντεο και κάνει το marketing της MyTragoudia.GR."
+    "bio": "Ο Περσέας φτιάχνει τα βίντεο και κάνει το marketing της MyTragoudia.GR.",
+    "name_en": "Perseas",
+    "roles_en": [
+      "Member",
+      "Video & Marketing"
+    ],
+    "bio_en": "Perseas makes the videos and does the marketing for MyTragoudia.GR."
   },
   {
     "name": "Νικόλας",
     "roles": [
       "Μαέστρος"
     ],
-    "bio": "Ο Νικόλας είναι ο μαέστρος μας και βοηθάει με τα τραγούδια."
+    "bio": "Ο Νικόλας είναι ο μαέστρος μας και βοηθάει με τα τραγούδια.",
+    "name_en": "Nikolas",
+    "roles_en": [
+      "Conductor"
+    ],
+    "bio_en": "Nikolas is our conductor and helps with the songs."
   }
 ]

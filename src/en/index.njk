@@ -1,0 +1,29 @@
+---
+layout: base.njk
+description: A few friends, one laptop and a lot of love for music.
+permalink: /en/
+---
+<section class="hero">
+{% include "hero-video.njk" %}
+<div class="wrap">
+<h1>A few people,<br>a lot of songs.</h1>
+<p class="lead">We're a small group of friends who make music. We write our own tracks, make remixes, rework songs we love and put whatever comes out up here.</p>
+<div class="actions"><a class="btn primary" href="/en/lyrics/">See the lyrics</a><a class="btn" href="/en/about/">Who we are</a></div>
+</div>
+<div class="wave-band">{% wave %}</div>
+</section>
+<section class="wrap block">
+<h2>What we do</h2>
+<div class="grid3">
+<article class="what"><span class="chip">We write</span><p>Lyrics and melodies from scratch. Some tracks are done in a day, others take months.</p></article>
+<article class="what"><span class="chip">Remixes</span><p>We take a song and give it a different rhythm, a different style, a different energy.</p></article>
+<article class="what"><span class="chip">Experiments</span><p>Covers, mashups and whatever else comes to mind. There are no rules, only sound.</p></article>
+</div>
+</section>
+{%- set latest = collections.enSongs | last %}
+{%- if latest %}
+<section class="wrap block">
+<h2>Latest lyrics</h2>
+<a class="track" href="{{ latest.url }}"><span class="mono small">Lyrics</span><span class="track-title">{{ latest.data.title }}</span><span class="arrow" aria-hidden="true">→</span></a>
+</section>
+{%- endif %}

@@ -1,0 +1,15 @@
+---
+layout: base.njk
+pageTitle: Lyrics
+description: Lyrics from the songs of MyTragoudia.GR.
+permalink: /en/lyrics/
+---
+<section class="wrap page-head"><p class="eyebrow">Lyrics</p><h1>Lyrics</h1>
+<p class="lead">The lyrics from our songs, translated into English so you can sing along. The list grows with every new track.</p></section>
+<section class="wrap block">
+<ol class="tracklist">
+{%- for song in collections.enSongs | reverse %}
+<li><a class="track" href="{{ song.url }}"><span class="mono small">{{ loop.revindex | pad2 }}</span><span class="track-title">{{ song.data.title }}{% if song.data.subtitle %}<span class="track-sub">{{ song.data.subtitle }}</span>{% endif %}</span><span class="arrow" aria-hidden="true">→</span></a></li>
+{%- endfor %}
+</ol>
+</section>

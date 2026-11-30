@@ -1,0 +1,40 @@
+---
+layout: base.njk
+pageTitle: About
+description: "Who we are: a small group of friends who make music."
+permalink: /en/about/
+---
+<section class="wrap page-head"><p class="eyebrow">About</p><h1>Who we are</h1>
+<img class="about-logo" src="/assets/icon-512.png" alt="The MyTragoudia.GR logo: Music Everywhere" width="512" height="512"></section>
+<section class="wrap prose">
+<p class="lead">We're not a record label or a professional studio. We're a few people who love music and want to make our own.</p>
+<p>MyTragoudia.GR started as a place to collect everything we make: songs we write, remixes of tracks we like, covers and experiments with sound.</p>
+<p>We work with what we have: a laptop, a microphone, headphones and a lot of enthusiasm. Some tracks turn out great, some not so much. We upload them all, because that's how we learn.</p>
+<h2>How we work</h2>
+<ul class="list">
+<li><strong>We write together.</strong> Someone brings an idea, a chorus or a beat, and the rest of us take it from there.</li>
+<li><strong>We remix.</strong> We change the tempo, the style and the arrangement until the track sounds new.</li>
+<li><strong>We share.</strong> The lyrics go up here, so every friend can sing along with us.</li>
+</ul>
+<p>Want to work with us or have an idea for a song? <a href="/en/contact/">Write to us</a>.</p>
+</section>
+<section class="wrap block">
+<h2>Find us on YouTube</h2>
+<a class="yt-card" href="{{ site.youtube.url }}" target="_blank" rel="noopener">
+<span class="yt-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+<span class="yt-text"><span class="mono small">YouTube</span><span class="yt-handle">{{ site.youtube.handle }}</span></span>
+<span class="arrow" aria-hidden="true">↗</span>
+</a>
+</section>
+<section class="wrap block">
+<h2>The people</h2>
+<div class="members">
+{%- for m in members %}
+<article class="member">
+<h3>{{ m.name_en }}</h3>
+<p class="roles">{% for r in m.roles_en %}<span class="chip">{{ r }}</span>{% endfor %}</p>
+<p>{{ m.bio_en | safe }}</p>
+</article>
+{%- endfor %}
+</div>
+</section>

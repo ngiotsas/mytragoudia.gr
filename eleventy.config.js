@@ -19,7 +19,12 @@ export default function (eleventyConfig) {
   eleventyConfig.addShortcode("year", () => String(new Date().getFullYear()));
   eleventyConfig.addFilter("pad2", (n) => String(n).padStart(2, "0"));
   eleventyConfig.addFilter("isActive", (itemUrl, pageUrl) =>
-    itemUrl === "/" ? pageUrl === "/" : String(pageUrl).startsWith(itemUrl)
+    itemUrl === "/" || itemUrl === "/en/" ? pageUrl === itemUrl : String(pageUrl).startsWith(itemUrl)
+  );
+
+  // Every Greek page has an English twin under /en/ and vice versa.
+  eleventyConfig.addFilter("altUrl", (url, locale) =>
+    locale === "en" ? String(url).replace(/^\/en\//, "/") : "/en" + url
   );
 
   // Decorative waveform under the home page hero.
