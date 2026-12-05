@@ -19,12 +19,17 @@ permalink: /en/about/
 <p>Want to work with us or have an idea for a song? <a href="/en/contact/">Write to us</a>.</p>
 </section>
 <section class="wrap block">
-<h2>Find us on YouTube</h2>
+<h2>Find us</h2>
 <a class="yt-card" href="{{ site.youtube.url }}" target="_blank" rel="noopener">
 <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z"/></svg></span>
 <span class="yt-text"><span class="mono small">YouTube</span><span class="yt-handle">{{ site.youtube.handle }}</span></span>
 <span class="arrow" aria-hidden="true">↗</span>
 </a>
+<ul class="social-grid">
+{%- for s in site.socials %}
+<li><a class="yt-card social-card" href="{{ s.url }}" target="_blank" rel="noopener"><span class="yt-text"><span class="mono small">{{ s.name }}</span><span class="yt-handle">{{ s.handle }}</span></span><span class="arrow" aria-hidden="true">↗</span></a></li>
+{%- endfor %}
+</ul>
 </section>
 <section class="wrap block">
 <h2>The people</h2>

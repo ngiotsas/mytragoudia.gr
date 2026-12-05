@@ -30,7 +30,7 @@
 <footer class="site-foot"><div class="wrap foot-row">
 <p><strong>{{ site.name }}</strong><br>{{ t.tagline }}</p>
 <nav aria-label="{{ t.footNav }}">{% for item in t.nav %}<a href="{{ item.url }}">{{ item.label }}</a>{% endfor %}</nav>
-<p class="foot-meta"><a class="foot-yt" href="{{ site.youtube.url }}" target="_blank" rel="noopener">YouTube {{ site.youtube.handle }}</a><a class="small" href="{{ t.privacyUrl }}">{{ t.privacy }}</a><a class="small" href="{{ t.accessibilityUrl }}">{{ t.accessibility }}</a><span class="mono small">© {% year %} mytragoudia.gr</span></p></div></footer>
+<p class="foot-meta"><span class="foot-social"><a href="{{ site.youtube.url }}" target="_blank" rel="noopener">YouTube</a>{% for s in site.socials %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.name }}</a>{% endfor %}</span><a class="small" href="{{ t.privacyUrl }}">{{ t.privacy }}</a><a class="small" href="{{ t.accessibilityUrl }}">{{ t.accessibility }}</a><span class="mono small">© {% year %} mytragoudia.gr</span></p></div></footer>
 <script src="https://cdn.jsdelivr.net/npm/sienna-accessibility@2.2.333/dist/sienna.min.js" data-asw-lang="{{ locale }}" defer></script>
 </body>
 </html>

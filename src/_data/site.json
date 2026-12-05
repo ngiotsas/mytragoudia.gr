@@ -3,7 +3,34 @@
   "url": "https://mytragoudia.gr",
   "email": "info@mytragoudia.gr",
   "youtube": {
-    "handle": "@followmytragoudia",
-    "url": "https://www.youtube.com/@followmytragoudia"
-  }
+    "handle": "@itismytragoudia",
+    "url": "https://www.youtube.com/@itismytragoudia"
+  },
+  "socials": [
+    {
+      "name": "Instagram",
+      "handle": "@mytragoudia",
+      "url": "https://www.instagram.com/mytragoudia/"
+    },
+    {
+      "name": "TikTok",
+      "handle": "@mytragoudia",
+      "url": "https://www.tiktok.com/@mytragoudia"
+    },
+    {
+      "name": "Facebook",
+      "handle": "mytragoudia",
+      "url": "https://www.facebook.com/mytragoudia"
+    },
+    {
+      "name": "Bluesky",
+      "handle": "@mytragoudia.gr",
+      "url": "https://bsky.app/profile/mytragoudia.gr"
+    },
+    {
+      "name": "X (Twitter)",
+      "handle": "@mytragoudia",
+      "url": "https://x.com/mytragoudia"
+    }
+  ]
 }
