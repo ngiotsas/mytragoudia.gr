@@ -17,6 +17,9 @@ export default function (eleventyConfig) {
     api.getFilteredByTag("songs").filter((song) => song.data.lang === "en")
   );
 
+  // Changes on every build so browsers fetch the fresh stylesheet after a deploy.
+  eleventyConfig.addGlobalData("build", () => Date.now().toString(36));
+
   eleventyConfig.addShortcode("year", () => String(new Date().getFullYear()));
   eleventyConfig.addFilter("pad2", (n) => String(n).padStart(2, "0"));
   eleventyConfig.addFilter("isActive", (itemUrl, pageUrl) =>

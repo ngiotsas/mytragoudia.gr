@@ -4,33 +4,39 @@
   "email": "info@mytragoudia.gr",
   "youtube": {
     "handle": "@itismytragoudia",
-    "url": "https://www.youtube.com/@itismytragoudia"
+    "url": "https://www.youtube.com/@itismytragoudia",
+    "icon": "youtube"
   },
   "socials": [
     {
       "name": "Instagram",
       "handle": "@mytragoudia",
-      "url": "https://www.instagram.com/mytragoudia/"
+      "url": "https://www.instagram.com/mytragoudia/",
+      "icon": "instagram"
     },
     {
       "name": "TikTok",
       "handle": "@mytragoudia",
-      "url": "https://www.tiktok.com/@mytragoudia"
+      "url": "https://www.tiktok.com/@mytragoudia",
+      "icon": "tiktok"
     },
     {
       "name": "Facebook",
       "handle": "mytragoudia",
-      "url": "https://www.facebook.com/mytragoudia"
+      "url": "https://www.facebook.com/mytragoudia",
+      "icon": "facebook"
     },
     {
       "name": "Bluesky",
       "handle": "@mytragoudia.gr",
-      "url": "https://bsky.app/profile/mytragoudia.gr"
+      "url": "https://bsky.app/profile/mytragoudia.gr",
+      "icon": "bluesky"
     },
     {
       "name": "Twitter",
       "handle": "@mytragoudia",
-      "url": "https://twitter.com/mytragoudia"
+      "url": "https://twitter.com/mytragoudia",
+      "icon": "twitter"
     }
   ]
 }

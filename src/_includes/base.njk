@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@700;800&family=Commissioner:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v={{ build }}">
 </head>
 <body>
 <header class="site-head"><div class="wrap head-row">
@@ -30,7 +30,7 @@
 <footer class="site-foot"><div class="wrap foot-row">
 <p><strong>{{ site.name }}</strong><br>{{ t.tagline }}</p>
 <nav aria-label="{{ t.footNav }}">{% for item in t.nav %}<a href="{{ item.url }}">{{ item.label }}</a>{% endfor %}</nav>
-<p class="foot-meta"><span class="foot-social"><a href="{{ site.youtube.url }}" target="_blank" rel="noopener">YouTube</a>{% for s in site.socials %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.name }}</a>{% endfor %}</span><a class="small" href="{{ t.privacyUrl }}">{{ t.privacy }}</a><a class="small" href="{{ t.accessibilityUrl }}">{{ t.accessibility }}</a><span class="mono small">© {% year %} mytragoudia.gr</span></p></div></footer>
+<p class="foot-meta"><span class="foot-social"><a href="{{ site.youtube.url }}" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">{% include "icons/youtube.svg" %}</a>{% for s in site.socials %}<a href="{{ s.url }}" target="_blank" rel="noopener" aria-label="{{ s.name }}" title="{{ s.name }}">{% include "icons/" + s.icon + ".svg" %}</a>{% endfor %}</span><a class="small" href="{{ t.privacyUrl }}">{{ t.privacy }}</a><a class="small" href="{{ t.accessibilityUrl }}">{{ t.accessibility }}</a><span class="mono small">© {% year %} mytragoudia.gr</span></p></div></footer>
 <script src="https://cdn.jsdelivr.net/npm/sienna-accessibility@2.2.333/dist/sienna.min.js" data-asw-lang="{{ locale }}" defer></script>
 </body>
 </html>
