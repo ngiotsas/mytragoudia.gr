@@ -10,3 +10,8 @@ audio: /assets/thelis-na-tis-fas.m4a
 θέλεις να τις φας
 απ' την παντόφλα της μαμάς!
 *(δύο φορές)*
+
+I wanna wish you a merry Christmas,
+I wanna wish you a merry Christmas,
+I wanna wish you a merry Christmas,
+γιατί θέλεις να τις φας!

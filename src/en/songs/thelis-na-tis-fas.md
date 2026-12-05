@@ -11,3 +11,8 @@ you wanna get smacked,
 you wanna get smacked
 with Mama's slipper, whack!
 *(twice)*
+
+I wanna wish you a merry Christmas,
+I wanna wish you a merry Christmas,
+I wanna wish you a merry Christmas,
+'cause you wanna get smacked!
