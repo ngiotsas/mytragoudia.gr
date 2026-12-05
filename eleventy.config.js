@@ -4,6 +4,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/ads.txt");
+  eleventyConfig.addPassthroughCopy("src/.well-known");
 
   // Single line breaks inside a verse stay as line breaks.
   eleventyConfig.amendLibrary("md", (md) => md.set({ breaks: true }));
