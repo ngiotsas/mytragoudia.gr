@@ -48,9 +48,7 @@
 <a class="logo" href="{{ t.home }}"><img class="logo-mark" src="/assets/apple-touch-icon.png" alt="" width="40" height="40">MyTragoudia<span>.GR</span></a>
 <nav aria-label="{{ t.mainNav }}">
 {%- for item in t.nav %}<a href="{{ item.url }}"{% if item.url | isActive(page.url) %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor -%}
-<details class="lang-menu" data-lang-menu><summary aria-label="{{ t.langLabel }}">{% for l in langs %}{% if l.code == locale %}{{ l.short }}{% endif %}{% endfor %}</summary>
-<ul>{% for l in langs %}<li><a href="{{ page.url | localeUrl(locale, l.code) }}" hreflang="{{ l.code }}" lang="{{ l.code }}"{% if l.code == locale %} aria-current="true"{% endif %}><span class="mono">{{ l.short }}</span>{{ l.name }}</a></li>{% endfor %}</ul>
-</details>
+<a class="lang-switch" href="{{ page.url | localeUrl(locale, t.switchLang) }}" hreflang="{{ t.switchLang }}" lang="{{ t.switchLang }}" aria-label="{{ t.switchLabel }}">{{ t.switchText }}</a>
 </nav></div></header>
 <main>
 {{ content | safe }}
@@ -71,11 +69,6 @@
 <p class="foot-meta"><span class="foot-social"><a href="{{ site.youtube.url }}" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">{% include "icons/youtube.svg" %}</a>{% for s in site.socials %}<a href="{{ s.url }}" target="_blank" rel="noopener" aria-label="{{ s.name }}" title="{{ s.name }}">{% include "icons/" + s.icon + ".svg" %}</a>{% endfor %}</span><a class="small" href="{{ t.privacyUrl }}">{{ t.privacy }}</a><a class="small" href="{{ t.accessibilityUrl }}">{{ t.accessibility }}</a><a class="small mono" href="/llms.txt">LLMS.TXT</a><span class="mono small">© {% year %} mytragoudia.gr</span><span class="small">{{ t.credit }} <a href="https://giotsastech.com" target="_blank" rel="noopener">GiotsasTech</a></span></p></div></footer>
 <script>
 (function () {
-  // Close the language menu on an outside click or Escape.
-  var menu = document.querySelector("[data-lang-menu]");
-  document.addEventListener("click", function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary").focus(); } });
-
   // MyTragoudia.GR Members: the email goes straight to Kit and nothing is kept in the browser.
   var form = document.querySelector("[data-newsletter]"), input = form.querySelector("input"),
       btn = form.querySelector("button"), status = form.querySelector("[data-newsletter-status]");

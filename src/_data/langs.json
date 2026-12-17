@@ -1,8 +1,4 @@
 [
-  { "code": "el", "prefix": "", "short": "ΕΛ", "name": "Ελληνικά", "og": "el_GR" },
-  { "code": "en", "prefix": "/en", "short": "EN", "name": "English", "og": "en_US" },
-  { "code": "de", "prefix": "/de", "short": "DE", "name": "Deutsch", "og": "de_DE" },
-  { "code": "fr", "prefix": "/fr", "short": "FR", "name": "Français", "og": "fr_FR" },
-  { "code": "es", "prefix": "/es", "short": "ES", "name": "Español", "og": "es_ES" },
-  { "code": "it", "prefix": "/it", "short": "IT", "name": "Italiano", "og": "it_IT" }
+  {"code": "el", "prefix": "", "short": "ΕΛ", "name": "Ελληνικά", "og": "el_GR"},
+  {"code": "en", "prefix": "/en", "short": "EN", "name": "English", "og": "en_US"}
 ]

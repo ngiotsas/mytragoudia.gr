@@ -1,9 +1,0 @@
-{
-  "layout": "song.njk",
-  "tags": "deSongs",
-  "permalink": "/de/lyrics/{{ page.fileSlug }}/",
-  "eleventyComputed": {
-    "pageTitle": "Songtext - {{ title }}",
-    "description": "Der Songtext von {{ title }}."
-  }
-}

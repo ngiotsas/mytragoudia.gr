@@ -34,7 +34,6 @@
     "play": "Αναπαραγωγή",
     "pause": "Παύση",
     "seek": "Θέση",
-    "langLabel": "Γλώσσα",
     "credit": "Σχεδίαση, ανάπτυξη και υποστήριξη:",
     "nlTitle": "Κάθε νέο τραγούδι, πρώτα στο email σου.",
     "nlText": "Γίνε μέλος του MyTragoudia.GR Members και μάθε πρώτος για κάθε νέο κομμάτι και στίχο. Δωρεάν, χωρίς spam.",
@@ -45,7 +44,10 @@
     "nlSending": "Περίμενε…",
     "nlDone": "Σχεδόν έτοιμο! Έλεγξε το email σου για να επιβεβαιώσεις.",
     "nlFailed": "Κάτι πήγε στραβά. Δοκίμασε ξανά σε λίγο.",
-    "nlInvalid": "Γράψε ένα σωστό email."
+    "nlInvalid": "Γράψε ένα σωστό email.",
+    "switchText": "EN",
+    "switchLabel": "English version",
+    "switchLang": "en"
   },
   "en": {
     "tagline": "A few friends, one laptop and a lot of love for music.",
@@ -82,7 +84,6 @@
     "play": "Play",
     "pause": "Pause",
     "seek": "Position",
-    "langLabel": "Language",
     "credit": "Designed, developed and powered by",
     "nlTitle": "Every new song, first in your inbox.",
     "nlText": "Join MyTragoudia.GR Members and be the first to hear about every new track and lyric. Free, no spam.",
@@ -93,198 +94,9 @@
     "nlSending": "One moment…",
     "nlDone": "Almost done! Check your email to confirm.",
     "nlFailed": "Something went wrong. Try again in a bit.",
-    "nlInvalid": "Enter a valid email."
-  },
-  "de": {
-    "tagline": "Ein paar Freunde, ein Laptop und ganz viel Liebe zur Musik.",
-    "home": "/de/",
-    "nav": [
-      {
-        "url": "/de/",
-        "label": "Start"
-      },
-      {
-        "url": "/de/about/",
-        "label": "Über uns"
-      },
-      {
-        "url": "/de/lyrics/",
-        "label": "Songtexte"
-      },
-      {
-        "url": "/de/contact/",
-        "label": "Kontakt"
-      }
-    ],
-    "mainNav": "Hauptnavigation",
-    "footNav": "Fußzeile",
-    "privacy": "Datenschutz",
-    "privacyUrl": "/de/privacy/",
-    "accessibility": "Barrierefreiheit",
-    "accessibilityUrl": "/de/accessibility/",
-    "lyrics": "Songtexte",
-    "lyricsUrl": "/de/lyrics/",
-    "allLyrics": "← Alle Songtexte",
-    "translated": "Singbare deutsche Übersetzung",
-    "listen": "Hör dir den Song an",
-    "play": "Abspielen",
-    "pause": "Pause",
-    "seek": "Position",
-    "langLabel": "Sprache",
-    "credit": "Design, Entwicklung und Betrieb:",
-    "nlTitle": "Jeder neue Song, zuerst in deinem Postfach.",
-    "nlText": "Werde Teil von MyTragoudia.GR Members und erfahre als Erstes von jedem neuen Track und Songtext. Kostenlos, kein Spam.",
-    "nlLabel": "Deine E-Mail",
-    "nlButton": "Mitglied werden",
-    "nlNote": "Wir schicken dir eine E-Mail zur Bestätigung. Abmelden geht jederzeit.",
-    "nlNoteLink": "Wie wir deine E-Mail nutzen",
-    "nlSending": "Einen Moment…",
-    "nlDone": "Fast geschafft! Schau in dein Postfach und bestätige.",
-    "nlFailed": "Etwas ist schiefgelaufen. Versuch es gleich noch mal.",
-    "nlInvalid": "Gib eine gültige E-Mail ein."
-  },
-  "fr": {
-    "tagline": "Quelques amis, un ordinateur portable et beaucoup d'amour pour la musique.",
-    "home": "/fr/",
-    "nav": [
-      {
-        "url": "/fr/",
-        "label": "Accueil"
-      },
-      {
-        "url": "/fr/about/",
-        "label": "À propos"
-      },
-      {
-        "url": "/fr/lyrics/",
-        "label": "Paroles"
-      },
-      {
-        "url": "/fr/contact/",
-        "label": "Contact"
-      }
-    ],
-    "mainNav": "Navigation principale",
-    "footNav": "Pied de page",
-    "privacy": "Confidentialité",
-    "privacyUrl": "/fr/privacy/",
-    "accessibility": "Accessibilité",
-    "accessibilityUrl": "/fr/accessibility/",
-    "lyrics": "Paroles",
-    "lyricsUrl": "/fr/lyrics/",
-    "allLyrics": "← Toutes les paroles",
-    "translated": "Traduction française à chanter",
-    "listen": "Écoute la chanson",
-    "play": "Lecture",
-    "pause": "Pause",
-    "seek": "Position",
-    "langLabel": "Langue",
-    "credit": "Conçu, développé et propulsé par",
-    "nlTitle": "Chaque nouvelle chanson, d'abord dans ta boîte mail.",
-    "nlText": "Rejoins MyTragoudia.GR Members et sois le premier au courant de chaque nouveau morceau et de chaque nouvelle parole. Gratuit, sans spam.",
-    "nlLabel": "Ton email",
-    "nlButton": "Devenir membre",
-    "nlNote": "On t'enverra un email de confirmation. Désinscription possible à tout moment.",
-    "nlNoteLink": "Comment on utilise ton email",
-    "nlSending": "Un instant…",
-    "nlDone": "Presque fini ! Vérifie tes emails pour confirmer.",
-    "nlFailed": "Un problème est survenu. Réessaie dans un instant.",
-    "nlInvalid": "Saisis un email valide."
-  },
-  "es": {
-    "tagline": "Unos cuantos amigos, un portátil y mucho amor por la música.",
-    "home": "/es/",
-    "nav": [
-      {
-        "url": "/es/",
-        "label": "Inicio"
-      },
-      {
-        "url": "/es/about/",
-        "label": "Nosotros"
-      },
-      {
-        "url": "/es/lyrics/",
-        "label": "Letras"
-      },
-      {
-        "url": "/es/contact/",
-        "label": "Contacto"
-      }
-    ],
-    "mainNav": "Navegación principal",
-    "footNav": "Pie de página",
-    "privacy": "Privacidad",
-    "privacyUrl": "/es/privacy/",
-    "accessibility": "Accesibilidad",
-    "accessibilityUrl": "/es/accessibility/",
-    "lyrics": "Letras",
-    "lyricsUrl": "/es/lyrics/",
-    "allLyrics": "← Todas las letras",
-    "translated": "Traducción al español para cantar",
-    "listen": "Escucha la canción",
-    "play": "Reproducir",
-    "pause": "Pausa",
-    "seek": "Posición",
-    "langLabel": "Idioma",
-    "credit": "Diseñado, desarrollado y mantenido por",
-    "nlTitle": "Cada canción nueva, primero en tu correo.",
-    "nlText": "Únete a MyTragoudia.GR Members y entérate antes que nadie de cada tema y cada letra nueva. Gratis y sin spam.",
-    "nlLabel": "Tu email",
-    "nlButton": "Hazte miembro",
-    "nlNote": "Te enviaremos un email para confirmar. Puedes darte de baja cuando quieras.",
-    "nlNoteLink": "Cómo usamos tu email",
-    "nlSending": "Un momento…",
-    "nlDone": "¡Casi listo! Revisa tu correo para confirmar.",
-    "nlFailed": "Algo ha fallado. Inténtalo de nuevo en un rato.",
-    "nlInvalid": "Escribe un email válido."
-  },
-  "it": {
-    "tagline": "Pochi amici, un portatile e tanto amore per la musica.",
-    "home": "/it/",
-    "nav": [
-      {
-        "url": "/it/",
-        "label": "Home"
-      },
-      {
-        "url": "/it/about/",
-        "label": "Chi siamo"
-      },
-      {
-        "url": "/it/lyrics/",
-        "label": "Testi"
-      },
-      {
-        "url": "/it/contact/",
-        "label": "Contatti"
-      }
-    ],
-    "mainNav": "Navigazione principale",
-    "footNav": "Piè di pagina",
-    "privacy": "Privacy",
-    "privacyUrl": "/it/privacy/",
-    "accessibility": "Accessibilità",
-    "accessibilityUrl": "/it/accessibility/",
-    "lyrics": "Testi",
-    "lyricsUrl": "/it/lyrics/",
-    "allLyrics": "← Tutti i testi",
-    "translated": "Traduzione italiana cantabile",
-    "listen": "Ascolta la canzone",
-    "play": "Riproduci",
-    "pause": "Pausa",
-    "seek": "Posizione",
-    "langLabel": "Lingua",
-    "credit": "Progettato, sviluppato e gestito da",
-    "nlTitle": "Ogni nuova canzone, prima nella tua email.",
-    "nlText": "Entra in MyTragoudia.GR Members e scopri per primo ogni nuovo pezzo e ogni nuovo testo. Gratis, niente spam.",
-    "nlLabel": "La tua email",
-    "nlButton": "Diventa membro",
-    "nlNote": "Ti manderemo un'email di conferma. Puoi disiscriverti quando vuoi.",
-    "nlNoteLink": "Come usiamo la tua email",
-    "nlSending": "Un attimo…",
-    "nlDone": "Quasi fatto! Controlla la tua email per confermare.",
-    "nlFailed": "Qualcosa è andato storto. Riprova tra poco.",
-    "nlInvalid": "Inserisci un'email valida."
+    "nlInvalid": "Enter a valid email.",
+    "switchText": "ΕΛ",
+    "switchLabel": "Ελληνική έκδοση",
+    "switchLang": "el"
   }
 }

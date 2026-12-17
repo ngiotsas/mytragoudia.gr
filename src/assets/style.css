@@ -79,26 +79,7 @@ p { margin: 0; }
 }
 .site-head nav a:hover { background: var(--card); }
 .site-head nav a[aria-current="page"] { background: var(--ink); color: var(--paper); }
-/* Language menu: the pill opens a short list of the six languages. */
-.lang-menu { position: relative; }
-.lang-menu summary {
-  list-style: none; cursor: pointer; font-family: var(--mono); font-size: 0.85rem; font-weight: 500;
-  padding: 0.35rem 0.7rem; border-radius: 999px; border: 1.5px solid var(--line);
-}
-.lang-menu summary::-webkit-details-marker { display: none; }
-.lang-menu summary::after { content: ""; display: inline-block; margin-left: 0.4rem; border: 4px solid transparent; border-top-color: currentColor; transform: translateY(2px); }
-.lang-menu[open] summary::after { transform: translateY(-2px) rotate(180deg); }
-.lang-menu summary:hover { background: var(--card); }
-.lang-menu ul {
-  position: absolute; right: 0; top: calc(100% + 0.4rem); z-index: 10; margin: 0; padding: 0.35rem; list-style: none;
-  min-width: 11rem; background: var(--card); border: 1px solid var(--line); border-radius: 0.9rem;
-  box-shadow: 0 10px 30px color-mix(in srgb, var(--ink) 14%, transparent);
-}
-.site-head .lang-menu a { display: flex; gap: 0.6rem; align-items: baseline; border-radius: 0.6rem; }
-.site-head .lang-menu a:hover { background: var(--paper); }
-.site-head .lang-menu a .mono { font-size: 0.8rem; color: var(--muted); min-width: 1.6rem; }
-.site-head .lang-menu a[aria-current="true"] { background: var(--ink); color: var(--paper); }
-.site-head .lang-menu a[aria-current="true"] .mono { color: inherit; }
+.site-head nav a.lang-switch { font-family: var(--mono); font-size: 0.85rem; border: 1.5px solid var(--line); }
 
 /* Hero */
 .hero { padding-top: clamp(2.5rem, 7vw, 5rem); display: grid; gap: 2.5rem; position: relative; isolation: isolate; overflow: hidden; }

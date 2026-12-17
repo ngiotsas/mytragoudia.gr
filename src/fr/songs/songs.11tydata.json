@@ -1,9 +1,0 @@
-{
-  "layout": "song.njk",
-  "tags": "frSongs",
-  "permalink": "/fr/lyrics/{{ page.fileSlug }}/",
-  "eleventyComputed": {
-    "pageTitle": "Paroles - {{ title }}",
-    "description": "Les paroles de {{ title }}."
-  }
-}
