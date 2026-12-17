@@ -66,17 +66,15 @@
     "bio_en": "Perseas makes the videos and does the marketing for MyTragoudia.GR."
   },
   {
-    "name": "Νικόλας Κ",
+    "name": "Νικόλας",
     "roles": [
-      "Μέλος",
       "Μαέστρος"
     ],
-    "bio": "Ο Νικόλας Κ είναι μέλος της παρέας κι ο μαέστρος μας. Βοηθάει με τα τραγούδια.",
-    "name_en": "Nikolas K",
+    "bio": "Ο Νικόλας είναι ο μαέστρος μας και βοηθάει με τα τραγούδια.",
+    "name_en": "Nikolas",
     "roles_en": [
-      "Member",
       "Conductor"
     ],
-    "bio_en": "Nikolas K is a member of the crew and our conductor. He helps with the songs."
+    "bio_en": "Nikolas is our conductor and helps with the songs."
   }
 ]
