@@ -1,0 +1,45 @@
+---
+layout: base.njk
+pageTitle: "Chi siamo"
+description: "Chi siamo: un piccolo gruppo di amici che fa musica."
+permalink: /it/about/
+---
+<section class="wrap page-head"><p class="eyebrow">Chi siamo</p><h1>Chi siamo</h1>
+<img class="about-logo" src="/assets/icon-512.png" alt="Il logo di MyTragoudia.GR: Music Everywhere" width="512" height="512"></section>
+<section class="wrap prose">
+<p class="lead">Non siamo un'etichetta discografica né uno studio professionale. Siamo poche persone che amano la musica e vogliono farne di propria.</p>
+<p>MyTragoudia.GR è nato come un posto dove raccogliere tutto quello che creiamo: canzoni che scriviamo, remix di pezzi che ci piacciono, cover ed esperimenti con il suono.</p>
+<p>Lavoriamo con quello che abbiamo: un portatile, un microfono, le cuffie e tanta voglia. Alcuni pezzi vengono benissimo, altri un po' meno. Li carichiamo tutti, perché è così che impariamo.</p>
+<h2>Come lavoriamo</h2>
+<ul class="list">
+<li><strong>Scriviamo insieme.</strong> Qualcuno porta un'idea, un ritornello o un beat, e gli altri vanno avanti da lì.</li>
+<li><strong>Remixiamo.</strong> Cambiamo tempo, stile e arrangiamento finché il pezzo non suona nuovo.</li>
+<li><strong>Condividiamo.</strong> I testi vengono pubblicati qui, così ogni amico può cantare con noi.</li>
+</ul>
+<p>Vuoi collaborare con noi o hai un'idea per una canzone? <a href="/it/contact/">Scrivici</a>.</p>
+</section>
+<section class="wrap block">
+<h2>Dove trovarci</h2>
+<a class="yt-card" href="{{ site.youtube.url }}" target="_blank" rel="noopener">
+<span class="yt-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+<span class="yt-text"><span class="mono small">YouTube</span><span class="yt-handle">{{ site.youtube.handle }}</span></span>
+<span class="arrow" aria-hidden="true">↗</span>
+</a>
+<ul class="social-grid">
+{%- for s in site.socials %}
+<li><a class="yt-card" href="{{ s.url }}" target="_blank" rel="noopener"><span class="yt-play" aria-hidden="true">{% include "icons/" + s.icon + ".svg" %}</span><span class="yt-text"><span class="mono small">{{ s.name }}</span><span class="yt-handle">{{ s.handle }}</span></span><span class="arrow" aria-hidden="true">↗</span></a></li>
+{%- endfor %}
+</ul>
+</section>
+<section class="wrap block">
+<h2>Le persone</h2>
+<div class="members">
+{%- for m in members %}
+<article class="member">
+<h3>{{ m.name_en }}</h3>
+<p class="roles">{% for r in m.roles_it %}<span class="chip">{{ r }}</span>{% endfor %}</p>
+<p>{{ m.bio_it | safe }}</p>
+</article>
+{%- endfor %}
+</div>
+</section>

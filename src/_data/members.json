@@ -9,7 +9,23 @@
     "roles_en": [
       "Owner"
     ],
-    "bio_en": "Achilleas, one of the owners of MyTragoudia.GR, made the <strong>first</strong> song together with the other Achilleas, and set the whole “vibe”."
+    "bio_en": "Achilleas, one of the owners of MyTragoudia.GR, made the <strong>first</strong> song together with the other Achilleas, and set the whole “vibe”.",
+    "roles_de": [
+      "Owner"
+    ],
+    "bio_de": "Achilleas, einer der Owner von MyTragoudia.GR, hat zusammen mit dem anderen Achilleas den <strong>ersten</strong> Song gemacht und den ganzen „Vibe“ geprägt.",
+    "roles_fr": [
+      "Owner"
+    ],
+    "bio_fr": "Achilleas, l'un des owners de MyTragoudia.GR, a fait le <strong>premier</strong> morceau avec l'autre Achilleas, et a donné tout le « vibe ».",
+    "roles_es": [
+      "Owner"
+    ],
+    "bio_es": "Achilleas, uno de los owners de MyTragoudia.GR, hizo la <strong>primera</strong> canción junto con el otro Achilleas y marcó todo el «vibe».",
+    "roles_it": [
+      "Owner"
+    ],
+    "bio_it": "Achilleas, uno degli owner di MyTragoudia.GR, ha fatto la <strong>prima</strong> canzone insieme all'altro Achilleas e ha creato tutto il «vibe»."
   },
   {
     "name": "Αχιλλέας Β",
@@ -21,7 +37,23 @@
     "roles_en": [
       "Owner"
     ],
-    "bio_en": "Achilleas, one of the owners of MyTragoudia.GR, made the <strong>first</strong> song together with the other Achilleas, and set the whole “vibe”."
+    "bio_en": "Achilleas, one of the owners of MyTragoudia.GR, made the <strong>first</strong> song together with the other Achilleas, and set the whole “vibe”.",
+    "roles_de": [
+      "Owner"
+    ],
+    "bio_de": "Achilleas, einer der Owner von MyTragoudia.GR, hat zusammen mit dem anderen Achilleas den <strong>ersten</strong> Song gemacht und den ganzen „Vibe“ geprägt.",
+    "roles_fr": [
+      "Owner"
+    ],
+    "bio_fr": "Achilleas, l'un des owners de MyTragoudia.GR, a fait le <strong>premier</strong> morceau avec l'autre Achilleas, et a donné tout le « vibe ».",
+    "roles_es": [
+      "Owner"
+    ],
+    "bio_es": "Achilleas, uno de los owners de MyTragoudia.GR, hizo la <strong>primera</strong> canción junto con el otro Achilleas y marcó todo el «vibe».",
+    "roles_it": [
+      "Owner"
+    ],
+    "bio_it": "Achilleas, uno degli owner di MyTragoudia.GR, ha fatto la <strong>prima</strong> canzone insieme all'altro Achilleas e ha creato tutto il «vibe»."
   },
   {
     "name": "Θανάσης",
@@ -35,7 +67,27 @@
       "Member",
       "Lyricist"
     ],
-    "bio_en": "Thanasis is the lyricist of MyTragoudia.GR. Of course, he’s not the only one who writes the songs."
+    "bio_en": "Thanasis is the lyricist of MyTragoudia.GR. Of course, he’s not the only one who writes the songs.",
+    "roles_de": [
+      "Mitglied",
+      "Texter"
+    ],
+    "bio_de": "Thanasis ist der Texter von MyTragoudia.GR. Natürlich ist er nicht der Einzige, der die Songs schreibt.",
+    "roles_fr": [
+      "Membre",
+      "Parolier"
+    ],
+    "bio_fr": "Thanasis est le parolier de MyTragoudia.GR. Bien sûr, ce n'est pas le seul à écrire les chansons.",
+    "roles_es": [
+      "Miembro",
+      "Letrista"
+    ],
+    "bio_es": "Thanasis es el letrista de MyTragoudia.GR. Claro que no es el único que escribe las canciones.",
+    "roles_it": [
+      "Membro",
+      "Paroliere"
+    ],
+    "bio_it": "Thanasis è il paroliere di MyTragoudia.GR. Ovviamente non è l'unico a scrivere le canzoni."
   },
   {
     "name": "Nikos",
@@ -49,7 +101,27 @@
       "Member",
       "IT"
     ],
-    "bio_en": "Nikos, from <a href=\"https://giotsastech.com\" target=\"_blank\" rel=\"noopener\">GiotsasTech</a>, is the web developer, the designer and the IT person of MyTragoudia.GR. Sometimes he makes videos too."
+    "bio_en": "Nikos, from <a href=\"https://giotsastech.com\" target=\"_blank\" rel=\"noopener\">GiotsasTech</a>, is the web developer, the designer and the IT person of MyTragoudia.GR. Sometimes he makes videos too.",
+    "roles_de": [
+      "Mitglied",
+      "IT"
+    ],
+    "bio_de": "Nikos von <a href=\"https://giotsastech.com\" target=\"_blank\" rel=\"noopener\">GiotsasTech</a> ist der Webentwickler, der Designer und der IT-Mensch von MyTragoudia.GR. Manchmal macht er auch Videos.",
+    "roles_fr": [
+      "Membre",
+      "IT"
+    ],
+    "bio_fr": "Nikos, de <a href=\"https://giotsastech.com\" target=\"_blank\" rel=\"noopener\">GiotsasTech</a>, est le développeur web, le designer et le gars de l'IT de MyTragoudia.GR. Parfois, il fait aussi des vidéos.",
+    "roles_es": [
+      "Miembro",
+      "IT"
+    ],
+    "bio_es": "Nikos, de <a href=\"https://giotsastech.com\" target=\"_blank\" rel=\"noopener\">GiotsasTech</a>, es el desarrollador web, el diseñador y el chico de IT de MyTragoudia.GR. A veces también hace vídeos.",
+    "roles_it": [
+      "Membro",
+      "IT"
+    ],
+    "bio_it": "Nikos, di <a href=\"https://giotsastech.com\" target=\"_blank\" rel=\"noopener\">GiotsasTech</a>, è lo sviluppatore web, il designer e il tecnico IT di MyTragoudia.GR. A volte fa anche i video."
   },
   {
     "name": "Περσέας",
@@ -63,18 +135,60 @@
       "Member",
       "Video & Marketing"
     ],
-    "bio_en": "Perseas makes the videos and does the marketing for MyTragoudia.GR."
+    "bio_en": "Perseas makes the videos and does the marketing for MyTragoudia.GR.",
+    "roles_de": [
+      "Mitglied",
+      "Video & Marketing"
+    ],
+    "bio_de": "Perseas macht die Videos und das Marketing von MyTragoudia.GR.",
+    "roles_fr": [
+      "Membre",
+      "Vidéo & Marketing"
+    ],
+    "bio_fr": "Perseas fait les vidéos et le marketing de MyTragoudia.GR.",
+    "roles_es": [
+      "Miembro",
+      "Vídeo y Marketing"
+    ],
+    "bio_es": "Perseas hace los vídeos y el marketing de MyTragoudia.GR.",
+    "roles_it": [
+      "Membro",
+      "Video & Marketing"
+    ],
+    "bio_it": "Perseas fa i video e il marketing di MyTragoudia.GR."
   },
   {
-    "name": "Νικόλας",
+    "name": "Νικόλας Κ",
     "roles": [
+      "Μέλος",
       "Μαέστρος"
     ],
-    "bio": "Ο Νικόλας είναι ο μαέστρος μας και βοηθάει με τα τραγούδια.",
-    "name_en": "Nikolas",
+    "bio": "Ο Νικόλας Κ είναι μέλος της παρέας κι ο μαέστρος μας. Βοηθάει με τα τραγούδια.",
+    "name_en": "Nikolas K",
     "roles_en": [
+      "Member",
       "Conductor"
     ],
-    "bio_en": "Nikolas is our conductor and helps with the songs."
+    "bio_en": "Nikolas K is a member of the crew and our conductor. He helps with the songs.",
+    "roles_de": [
+      "Mitglied",
+      "Dirigent"
+    ],
+    "bio_de": "Nikolas K ist Mitglied der Gruppe und unser Dirigent. Er hilft bei den Songs.",
+    "roles_fr": [
+      "Membre",
+      "Chef d'orchestre"
+    ],
+    "bio_fr": "Nikolas K est membre de la bande et notre chef d'orchestre. Il aide pour les chansons.",
+    "roles_es": [
+      "Miembro",
+      "Director"
+    ],
+    "bio_es": "Nikolas K es miembro del grupo y nuestro director. Ayuda con las canciones.",
+    "roles_it": [
+      "Membro",
+      "Direttore"
+    ],
+    "bio_it": "Nikolas K è un membro del gruppo e il nostro direttore. Aiuta con le canzoni."
   }
 ]

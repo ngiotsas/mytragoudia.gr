@@ -1,0 +1,15 @@
+---
+layout: base.njk
+pageTitle: Paroles
+description: Les paroles des chansons de MyTragoudia.GR.
+permalink: /fr/lyrics/
+---
+<section class="wrap page-head"><p class="eyebrow">Paroles</p><h1>Paroles</h1>
+<p class="lead">Les paroles de nos chansons, traduites en français pour que tu puisses chanter avec nous. La liste s'allonge à chaque nouveau morceau.</p></section>
+<section class="wrap block">
+<ol class="tracklist">
+{%- for song in collections.frSongs | reverse %}
+<li><a class="track" href="{{ song.url }}"><span class="mono small">{{ loop.revindex | pad2 }}</span><span class="track-title">{{ song.data.title }}{% if song.data.subtitle %}<span class="track-sub">{{ song.data.subtitle }}</span>{% endif %}</span><span class="arrow" aria-hidden="true">→</span></a></li>
+{%- endfor %}
+</ol>
+</section>

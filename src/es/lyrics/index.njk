@@ -1,0 +1,15 @@
+---
+layout: base.njk
+pageTitle: Letras
+description: Las letras de las canciones de MyTragoudia.GR.
+permalink: /es/lyrics/
+---
+<section class="wrap page-head"><p class="eyebrow">Letras</p><h1>Letras</h1>
+<p class="lead">Las letras de nuestras canciones, traducidas al español para que puedas cantar con nosotros. La lista crece con cada tema nuevo.</p></section>
+<section class="wrap block">
+<ol class="tracklist">
+{%- for song in collections.esSongs | reverse %}
+<li><a class="track" href="{{ song.url }}"><span class="mono small">{{ loop.revindex | pad2 }}</span><span class="track-title">{{ song.data.title }}{% if song.data.subtitle %}<span class="track-sub">{{ song.data.subtitle }}</span>{% endif %}</span><span class="arrow" aria-hidden="true">→</span></a></li>
+{%- endfor %}
+</ol>
+</section>

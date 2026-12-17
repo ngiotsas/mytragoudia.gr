@@ -1,0 +1,26 @@
+---
+layout: base.njk
+pageTitle: Contacto
+description: Ponte en contacto con el equipo de MyTragoudia.GR.
+permalink: /es/contact/
+---
+<section class="wrap page-head"><p class="eyebrow">Contacto</p><h1>Escríbenos</h1></section>
+<section class="wrap prose">
+<p class="lead">¿Tienes letras, una melodía o una canción que te gustaría oír en remix? Mándanos un mensaje y te responderemos.</p>
+<div class="contact-card">
+<span class="mono small">Email</span>
+<span class="email" id="email">{{ site.email }}</span>
+<button class="btn" type="button" id="copy-email">Copiar</button>
+<span class="small muted" id="copy-status" role="status"></span>
+</div>
+<p class="small muted">Lee primero la página <a href="/es/about/">Nosotros</a> para ver qué hacemos.</p>
+</section>
+<script>
+document.getElementById("copy-email").addEventListener("click", function () {
+  var el = document.getElementById("email"), s = document.getElementById("copy-status");
+  function sel() { var r = document.createRange(); r.selectNodeContents(el); var w = getSelection(); w.removeAllRanges(); w.addRange(r); s.textContent = "Seleccionado. Pulsa Ctrl+C / Cmd+C."; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(el.textContent.trim()).then(function () { s.textContent = "Copiado."; }, sel);
+  } else { sel(); }
+});
+</script>

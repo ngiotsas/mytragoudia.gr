@@ -1,0 +1,29 @@
+---
+layout: base.njk
+description: Ein paar Freunde, ein Laptop und ganz viel Liebe zur Musik.
+permalink: /de/
+---
+<section class="hero">
+{% include "hero-video.njk" %}
+<div class="wrap">
+<h1>Ein paar Leute,<br>viele Songs.</h1>
+<p class="lead">Wir sind eine kleine Gruppe von Freunden, die Musik machen. Wir schreiben eigene Tracks, machen Remixe, bauen Songs um, die wir lieben, und laden hier hoch, was dabei rauskommt.</p>
+<div class="actions"><a class="btn primary" href="/de/lyrics/">Zu den Songtexten</a><a class="btn" href="/de/about/">Wer wir sind</a></div>
+</div>
+<div class="wave-band">{% wave %}</div>
+</section>
+<section class="wrap block">
+<h2>Was wir machen</h2>
+<div class="grid3">
+<article class="what"><span class="chip">Wir schreiben</span><p>Texte und Melodien von null an. Manche Tracks sind an einem Tag fertig, andere brauchen Monate.</p></article>
+<article class="what"><span class="chip">Remixe</span><p>Wir nehmen einen Song und geben ihm einen anderen Rhythmus, einen anderen Stil, eine andere Energie.</p></article>
+<article class="what"><span class="chip">Experimente</span><p>Cover, Mashups und alles, was uns sonst einfällt. Es gibt keine Regeln, nur Sound.</p></article>
+</div>
+</section>
+{%- set latest = collections.deSongs | last %}
+{%- if latest %}
+<section class="wrap block">
+<h2>Neueste Songtexte</h2>
+<a class="track" href="{{ latest.url }}"><span class="mono small">Songtexte</span><span class="track-title">{{ latest.data.title }}</span><span class="arrow" aria-hidden="true">→</span></a>
+</section>
+{%- endif %}

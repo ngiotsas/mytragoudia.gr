@@ -1,0 +1,29 @@
+---
+layout: base.njk
+description: Quelques amis, un ordinateur portable et beaucoup d'amour pour la musique.
+permalink: /fr/
+---
+<section class="hero">
+{% include "hero-video.njk" %}
+<div class="wrap">
+<h1>Quelques personnes,<br>plein de chansons.</h1>
+<p class="lead">On est une petite bande d'amis qui fait de la musique. On écrit nos propres morceaux, on fait des remixes, on retravaille des chansons qu'on aime et on met ici tout ce qui en sort.</p>
+<div class="actions"><a class="btn primary" href="/fr/lyrics/">Voir les paroles</a><a class="btn" href="/fr/about/">Qui on est</a></div>
+</div>
+<div class="wave-band">{% wave %}</div>
+</section>
+<section class="wrap block">
+<h2>Ce qu'on fait</h2>
+<div class="grid3">
+<article class="what"><span class="chip">On écrit</span><p>Des paroles et des mélodies à partir de rien. Certains morceaux sont finis en un jour, d'autres prennent des mois.</p></article>
+<article class="what"><span class="chip">Remixes</span><p>On prend une chanson et on lui donne un autre rythme, un autre style, une autre énergie.</p></article>
+<article class="what"><span class="chip">Expériences</span><p>Reprises, mashups et tout ce qui nous passe par la tête. Pas de règles, juste du son.</p></article>
+</div>
+</section>
+{%- set latest = collections.frSongs | last %}
+{%- if latest %}
+<section class="wrap block">
+<h2>Dernières paroles</h2>
+<a class="track" href="{{ latest.url }}"><span class="mono small">Paroles</span><span class="track-title">{{ latest.data.title }}</span><span class="arrow" aria-hidden="true">→</span></a>
+</section>
+{%- endif %}
