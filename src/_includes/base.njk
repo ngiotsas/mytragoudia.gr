@@ -1,39 +1,13 @@
 {%- set t = i18n[locale] -%}
-{%- set fullTitle = (pageTitle + " | " + site.name) if pageTitle else site.name -%}
-{%- set pageDescription = description or t.tagline -%}
 <!DOCTYPE html>
 <html lang="{{ locale }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{{ fullTitle }}</title>
-<meta name="description" content="{{ pageDescription }}">
-<meta name="author" content="GiotsasTech">
-<link rel="author" href="https://giotsastech.com">
-<link rel="canonical" href="{{ site.url }}{{ page.url }}">
-{%- for l in langs %}
-<link rel="alternate" hreflang="{{ l.code }}" href="{{ site.url }}{{ page.url | localeUrl(locale, l.code) }}">
-{%- endfor %}
-<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ page.url | localeUrl(locale, 'el') }}">
-<meta property="og:type" content="{{ 'music.song' if audio else 'website' }}">
-<meta property="og:site_name" content="{{ site.name }}">
-<meta property="og:title" content="{{ fullTitle }}">
-<meta property="og:description" content="{{ pageDescription }}">
-<meta property="og:url" content="{{ site.url }}{{ page.url }}">
-<meta property="og:image" content="{{ site.url }}/assets/icon-512.png">
-{%- for l in langs %}
-<meta property="og:locale{% if l.code != locale %}:alternate{% endif %}" content="{{ l.og }}">
-{%- endfor %}
-<meta name="twitter:card" content="summary">
-<meta name="twitter:site" content="@mytragoudia">
-<meta name="twitter:title" content="{{ fullTitle }}">
-<meta name="twitter:description" content="{{ pageDescription }}">
-<meta name="twitter:image" content="{{ site.url }}/assets/icon-512.png">
-{%- if page.url == t.home %}
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"{{ site.url }}/#website","name":{{ site.name | dump | safe }},"url":"{{ site.url }}{{ page.url }}","inLanguage":"{{ locale }}","description":{{ t.tagline | dump | safe }},"publisher":{"@id":"{{ site.url }}/#group"},"creator":{"@type":"Organization","name":"GiotsasTech","url":"https://giotsastech.com"}},{"@type":"MusicGroup","@id":"{{ site.url }}/#group","name":{{ site.name | dump | safe }},"url":"{{ site.url }}/","logo":"{{ site.url }}/assets/icon-512.png","email":"{{ site.email }}","sameAs":["{{ site.youtube.url }}"{% for s in site.socials %},"{{ s.url }}"{% endfor %}]}]}</script>
-{%- elif audio %}
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicComposition","name":{{ title | dump | safe }},"url":"{{ site.url }}{{ page.url }}","inLanguage":"{{ locale }}","composer":{"@type":"MusicGroup","name":{{ site.name | dump | safe }},"url":"{{ site.url }}/"},"lyrics":{"@type":"CreativeWork","inLanguage":"{{ locale }}"}}</script>
-{%- endif %}
+<title>{% if pageTitle %}{{ pageTitle }} | {{ site.name }}{% else %}{{ site.name }}{% endif %}</title>
+<meta name="description" content="{{ description or t.tagline }}">
+<link rel="alternate" hreflang="{{ locale }}" href="{{ site.url }}{{ page.url }}">
+<link rel="alternate" hreflang="{{ t.switchLang }}" href="{{ site.url }}{{ page.url | altUrl(locale) }}">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/assets/icon-512.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -48,7 +22,7 @@
 <a class="logo" href="{{ t.home }}"><img class="logo-mark" src="/assets/apple-touch-icon.png" alt="" width="40" height="40">MyTragoudia<span>.GR</span></a>
 <nav aria-label="{{ t.mainNav }}">
 {%- for item in t.nav %}<a href="{{ item.url }}"{% if item.url | isActive(page.url) %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor -%}
-<a class="lang-switch" href="{{ page.url | localeUrl(locale, t.switchLang) }}" hreflang="{{ t.switchLang }}" lang="{{ t.switchLang }}" aria-label="{{ t.switchLabel }}">{{ t.switchText }}</a>
+<a class="lang-switch" href="{{ page.url | altUrl(locale) }}" hreflang="{{ t.switchLang }}" lang="{{ t.switchLang }}" aria-label="{{ t.switchLabel }}">{{ t.switchText }}</a>
 </nav></div></header>
 <main>
 {{ content | safe }}
@@ -66,7 +40,7 @@
 <div class="wrap foot-row">
 <p><strong>{{ site.name }}</strong><br>{{ t.tagline }}</p>
 <nav aria-label="{{ t.footNav }}">{% for item in t.nav %}<a href="{{ item.url }}">{{ item.label }}</a>{% endfor %}</nav>
-<p class="foot-meta"><span class="foot-social"><a href="{{ site.youtube.url }}" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">{% include "icons/youtube.svg" %}</a>{% for s in site.socials %}<a href="{{ s.url }}" target="_blank" rel="noopener" aria-label="{{ s.name }}" title="{{ s.name }}">{% include "icons/" + s.icon + ".svg" %}</a>{% endfor %}</span><a class="small" href="{{ t.privacyUrl }}">{{ t.privacy }}</a><a class="small" href="{{ t.accessibilityUrl }}">{{ t.accessibility }}</a><a class="small mono" href="/llms.txt">LLMS.TXT</a><span class="mono small">© {% year %} mytragoudia.gr</span><span class="small">{{ t.credit }} <a href="https://giotsastech.com" target="_blank" rel="noopener">GiotsasTech</a></span></p></div></footer>
+<p class="foot-meta"><span class="foot-social"><a href="{{ site.youtube.url }}" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">{% include "icons/youtube.svg" %}</a>{% for s in site.socials %}<a href="{{ s.url }}" target="_blank" rel="noopener" aria-label="{{ s.name }}" title="{{ s.name }}">{% include "icons/" + s.icon + ".svg" %}</a>{% endfor %}</span><a class="small" href="{{ t.privacyUrl }}">{{ t.privacy }}</a><a class="small" href="{{ t.accessibilityUrl }}">{{ t.accessibility }}</a><span class="mono small">© {% year %} mytragoudia.gr</span></p></div></footer>
 <script>
 (function () {
   // MyTragoudia.GR Members: the email goes straight to Kit and nothing is kept in the browser.

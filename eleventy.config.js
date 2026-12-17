@@ -23,15 +23,13 @@ export default function (eleventyConfig) {
   eleventyConfig.addShortcode("year", () => String(new Date().getFullYear()));
   eleventyConfig.addFilter("pad2", (n) => String(n).padStart(2, "0"));
   eleventyConfig.addFilter("isActive", (itemUrl, pageUrl) =>
-    /^\/([a-z]{2}\/)?$/.test(itemUrl) ? pageUrl === itemUrl : String(pageUrl).startsWith(itemUrl)
+    itemUrl === "/" || itemUrl === "/en/" ? pageUrl === itemUrl : String(pageUrl).startsWith(itemUrl)
   );
 
-  // Every page exists in every language: Greek at the root, the others under /<code>/.
-  eleventyConfig.addFilter("localeUrl", (url, from, to) => {
-    const bare = from === "el" ? String(url) : String(url).replace(new RegExp("^/" + from + "/"), "/");
-    return to === "el" ? bare : "/" + to + bare;
-  });
-  eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
+  // Every Greek page has an English twin under /en/ and vice versa.
+  eleventyConfig.addFilter("altUrl", (url, locale) =>
+    locale === "en" ? String(url).replace(/^\/en\//, "/") : "/en" + url
+  );
 
   // Decorative waveform under the home page hero.
   eleventyConfig.addShortcode("wave", (count) => {
