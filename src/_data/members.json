@@ -52,18 +52,18 @@
     "bio_en": "Nikos, from <a href=\"https://giotsastech.com\" target=\"_blank\" rel=\"noopener\">GiotsasTech</a>, is the web developer, the designer and the IT person of MyTragoudia.GR. Sometimes he makes videos too."
   },
   {
-    "name": "Περσέας",
+    "name": "Κωνσταντίνος",
     "roles": [
       "Μέλος",
-      "Βίντεο & Marketing"
+      "Στιχουργός"
     ],
-    "bio": "Ο Περσέας φτιάχνει τα βίντεο και κάνει το marketing της MyTragoudia.GR.",
-    "name_en": "Perseas",
+    "bio": "Ο Κωνσταντίνος γράφει στίχους για τη MyTragoudia.GR.",
+    "name_en": "Konstantinos",
     "roles_en": [
       "Member",
-      "Video & Marketing"
+      "Lyricist"
     ],
-    "bio_en": "Perseas makes the videos and does the marketing for MyTragoudia.GR."
+    "bio_en": "Konstantinos writes lyrics for MyTragoudia.GR."
   },
   {
     "name": "Νικόλας",
