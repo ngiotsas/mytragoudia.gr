@@ -2,9 +2,13 @@
 <div class="hero-bg" aria-hidden="true"><iframe id="hero-video" data-src="{{ heroSrc | safe }}" title="MyTragoudiaCover" tabindex="-1" allow="autoplay; encrypted-media" loading="eager"></iframe><noscript><iframe src="{{ heroSrc | safe }}" title="MyTragoudiaCover" tabindex="-1" allow="autoplay; encrypted-media"></iframe></noscript></div>
 <script>
 (function () {
-  // The hero video starts only once the intro is over, so it doesn't play unseen behind it.
-  var f = document.getElementById("hero-video"), box = document.getElementById("intro");
-  function load() { if (!f.src) f.src = f.dataset.src; }
+  // The hero video starts only once the intro is over, so it doesn't play unseen behind it,
+  // and never loads with reduced motion on (the CSS hides it then anyway).
+  var f = document.getElementById("hero-video"), box = document.getElementById("intro"), still = matchMedia("(prefers-reduced-motion: reduce)");
+  var on = false, ready = false;
+  function load() { ready = true; if (!on && !still.matches) { on = true; f.src = f.dataset.src; } }
+  // Turning reduced motion on mid-visit stops the video; turning it off starts it again.
+  if (still.addEventListener) still.addEventListener("change", function () { if (still.matches) { on = false; f.src = "about:blank"; } else if (ready) load(); });
   if (!document.documentElement.classList.contains("intro") || !box || box.classList.contains("intro-out")) load();
   else document.addEventListener("introdone", load);
 })();
