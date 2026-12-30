@@ -47,7 +47,9 @@
     "switchText": "EN",
     "switchLabel": "English version",
     "switchLang": "en",
-    "skip": "Παράλειψη"
+    "skip": "Παράλειψη",
+    "videoPause": "Παύση βίντεο",
+    "videoPlay": "Συνέχεια βίντεο"
   },
   "en": {
     "tagline": "A few friends, one laptop and a lot of love for music.",
@@ -97,6 +99,8 @@
     "switchText": "ΕΛ",
     "switchLabel": "Ελληνική έκδοση",
     "switchLang": "el",
-    "skip": "Skip"
+    "skip": "Skip",
+    "videoPause": "Pause video",
+    "videoPlay": "Play video"
   }
 }

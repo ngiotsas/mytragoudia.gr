@@ -1,14 +1,23 @@
-{%- set heroSrc = "https://www.youtube-nocookie.com/embed/pg6-lRloQMI?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=pg6-lRloQMI&amp;controls=0&amp;playsinline=1&amp;disablekb=1&amp;rel=0" -%}
+{%- set t = i18n[locale] -%}
+{%- set heroSrc = "https://www.youtube-nocookie.com/embed/pg6-lRloQMI?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=pg6-lRloQMI&amp;controls=0&amp;playsinline=1&amp;disablekb=1&amp;rel=0&amp;enablejsapi=1" -%}
 <div class="hero-bg" aria-hidden="true"><iframe id="hero-video" data-src="{{ heroSrc | safe }}" title="MyTragoudiaCover" tabindex="-1" allow="autoplay; encrypted-media" loading="eager"></iframe><noscript><iframe src="{{ heroSrc | safe }}" title="MyTragoudiaCover" tabindex="-1" allow="autoplay; encrypted-media"></iframe></noscript></div>
+<button class="btn hero-pause" type="button" id="hero-pause" hidden data-pause="{{ t.videoPause }}" data-play="{{ t.videoPlay }}">{{ t.videoPause }}</button>
 <script>
 (function () {
   // The hero video starts only once the intro is over, so it doesn't play unseen behind it,
   // and never loads with reduced motion on (the CSS hides it then anyway).
-  var f = document.getElementById("hero-video"), box = document.getElementById("intro"), still = matchMedia("(prefers-reduced-motion: reduce)");
-  var on = false, ready = false;
-  function load() { ready = true; if (!on && !still.matches) { on = true; f.src = f.dataset.src; } }
+  var f = document.getElementById("hero-video"), btn = document.getElementById("hero-pause"), box = document.getElementById("intro"), still = matchMedia("(prefers-reduced-motion: reduce)");
+  var on = false, ready = false, paused = false;
+  function label() { btn.textContent = paused ? btn.dataset.play : btn.dataset.pause; }
+  function load() { ready = true; if (!on && !still.matches) { on = true; paused = false; f.src = f.dataset.src; label(); btn.hidden = false; } }
+  // Pause and play go to the YouTube player through its postMessage interface (enablejsapi=1).
+  btn.addEventListener("click", function () {
+    paused = !paused;
+    f.contentWindow.postMessage(JSON.stringify({ event: "command", func: paused ? "pauseVideo" : "playVideo", args: [] }), "https://www.youtube-nocookie.com");
+    label();
+  });
   // Turning reduced motion on mid-visit stops the video; turning it off starts it again.
-  if (still.addEventListener) still.addEventListener("change", function () { if (still.matches) { on = false; f.src = "about:blank"; } else if (ready) load(); });
+  if (still.addEventListener) still.addEventListener("change", function () { if (still.matches) { on = false; btn.hidden = true; f.src = "about:blank"; } else if (ready) load(); });
   if (!document.documentElement.classList.contains("intro") || !box || box.classList.contains("intro-out")) load();
   else document.addEventListener("introdone", load);
 })();
