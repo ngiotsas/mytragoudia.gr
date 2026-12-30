@@ -1,17 +1,20 @@
 {%- set t = i18n[locale] -%}
-<form class="contact-form" action="https://rythmotopia.com/rythmotopia/contact.php" method="post" novalidate data-contact data-sending="{{ t.cfSending }}" data-done="{{ t.cfDone }}" data-failed="{{ t.cfFailed }}" data-invalid="{{ t.cfInvalid }}">
+<form class="contact-form" action="https://rythmotopia.com/rythmotopia/contact.php" method="post" novalidate data-contact data-sending="{{ t.cfSending }}" data-done="{{ t.cfDone }}" data-failed="{{ t.cfFailed }}" data-invalid="{{ t.cfInvalid }}" data-captcha="{{ t.cfCaptcha }}">
 <input type="hidden" name="site" value="mytragoudia">
 <label><span class="mono small">{{ t.cfName }}</span><input name="name" type="text" autocomplete="name" maxlength="100" required></label>
 <label><span class="mono small">Email</span><input name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required></label>
 <label><span class="mono small">{{ t.cfMessage }}</span><textarea name="message" rows="6" maxlength="5000" required></textarea></label>
 <label class="hp" aria-hidden="true">Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+<div class="cf-turnstile" data-sitekey="0x4AAAAAAHJ-HuWhWxmowK8z" data-language="{{ locale }}" data-size="flexible"></div>
 <button class="btn primary" type="submit">{{ t.cfSend }}</button>
 <p class="small form-status" role="status" data-contact-status></p>
 <p class="small muted">{{ t.cfNote }} <a href="{{ t.privacyUrl }}#contact-form">{{ t.cfNoteLink }}</a>.</p>
 </form>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script>
 (function () {
   // The message goes straight to our own mail script and nothing is kept in the browser.
+  // Cloudflare Turnstile adds its token to the form; each token works once, so the widget resets after every try.
   var form = document.querySelector("[data-contact]"), btn = form.querySelector("button"), status = form.querySelector("[data-contact-status]");
   var fields = form.querySelectorAll("input[required], textarea");
   function say(msg, bad) { status.textContent = msg; status.classList.toggle("is-error", !!bad); }
@@ -20,15 +23,17 @@
     var first = null;
     fields.forEach(function (f) { var ok = f.value.trim() && f.checkValidity(); f.setAttribute("aria-invalid", ok ? "false" : "true"); if (!ok && !first) first = f; });
     if (first) { say(form.dataset.invalid, true); first.focus(); return; }
+    var token = form.querySelector("[name='cf-turnstile-response']");
+    if (!token || !token.value) { say(form.dataset.captcha, true); return; }
     btn.disabled = true; say(form.dataset.sending);
     fetch(form.action, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) })
       .then(function (r) { return r.json().catch(function () { return {}; }); })
       .then(function (res) {
         if (res.ok) { form.reset(); say(form.dataset.done); }
-        else say(res.error === "invalid" ? form.dataset.invalid : form.dataset.failed, true);
+        else say(res.error === "invalid" ? form.dataset.invalid : res.error === "captcha" ? form.dataset.captcha : form.dataset.failed, true);
       })
       .catch(function () { say(form.dataset.failed, true); })
-      .then(function () { btn.disabled = false; });
+      .then(function () { btn.disabled = false; if (window.turnstile) turnstile.reset(form.querySelector(".cf-turnstile")); });
   });
 })();
 </script>
