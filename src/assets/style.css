@@ -263,7 +263,6 @@ html.intro .intro-screen { display: block; position: fixed; inset: 0; z-index: 2
 .contact-form input:focus-visible, .contact-form textarea:focus-visible { outline: 3px solid var(--tape); outline-offset: 2px; border-color: var(--accent); }
 .contact-form [aria-invalid="true"] { border-color: #d6455d; }
 .contact-form .btn { justify-self: start; }
-.contact-form .answer { max-width: 8rem; }
 .contact-form .btn:disabled { opacity: 0.6; cursor: progress; }
 .contact-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .contact-form { position: relative; }
