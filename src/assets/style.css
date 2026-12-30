@@ -250,3 +250,22 @@ html.intro .intro-screen { display: block; position: fixed; inset: 0; z-index: 2
 .intro-screen video { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
 .intro-screen.intro-out { opacity: 0; }
 .intro-skip { position: absolute; right: max(16px, env(safe-area-inset-right, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px)); background: var(--paper); }
+
+/* Contact form */
+.contact-form { display: grid; gap: 0.9rem; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.25rem; min-width: 0; }
+.contact-form label { display: grid; gap: 0.35rem; min-width: 0; }
+.contact-form label .mono { color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; }
+.contact-form input, .contact-form textarea {
+  width: 100%; box-sizing: border-box; min-width: 0; font: 500 1rem var(--body); color: var(--ink); background: var(--paper);
+  border: 1.5px solid var(--line); border-radius: 12px; padding: 0.7rem 1rem;
+}
+.contact-form textarea { min-height: 9rem; resize: vertical; line-height: 1.5; }
+.contact-form input:focus-visible, .contact-form textarea:focus-visible { outline: 3px solid var(--tape); outline-offset: 2px; border-color: var(--accent); }
+.contact-form [aria-invalid="true"] { border-color: #d6455d; }
+.contact-form .btn { justify-self: start; }
+.contact-form .btn:disabled { opacity: 0.6; cursor: progress; }
+.contact-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.contact-form { position: relative; }
+.form-status:empty { display: none; }
+.form-status { color: var(--ink); font-weight: 500; margin: 0; }
+.form-status.is-error { color: #d6455d; }
