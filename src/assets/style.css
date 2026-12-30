@@ -240,3 +240,11 @@ p { margin: 0; }
 .nl-status { color: var(--ink); font-weight: 500; }
 .nl-status.is-error { color: #d6455d; }
 @media (max-width: 760px) { .members-signup { grid-template-columns: 1fr; } }
+
+/* Intro video, once per session */
+.intro-screen { display: none; }
+html.intro { overflow: hidden; }
+html.intro .intro-screen { display: block; position: fixed; inset: 0; z-index: 2147483000; background: var(--paper); transition: opacity 0.4s ease; }
+.intro-screen video { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.intro-screen.intro-out { opacity: 0; }
+.intro-skip { position: absolute; right: max(16px, env(safe-area-inset-right, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px)); background: var(--paper); }

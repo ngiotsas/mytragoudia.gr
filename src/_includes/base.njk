@@ -16,8 +16,31 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@700;800&family=Commissioner:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="/assets/style.css?v={{ build }}">
+<script>try { if (!sessionStorage.getItem("introSeen") && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("intro"); } catch (e) {}</script>
 </head>
 <body>
+<div class="intro-screen" id="intro"><video id="intro-video" muted playsinline preload="auto" disablepictureinpicture disableremoteplayback aria-hidden="true"></video><button class="btn intro-skip" type="button" id="intro-skip">{{ t.skip }}</button></div>
+<script>
+(function () {
+  // Intro plays once per browser session. The video ignores the pointer, so right-click opens the page's own menu, not the video's.
+  var root = document.documentElement, box = document.getElementById("intro");
+  if (!root.classList.contains("intro")) { box.remove(); return; }
+  var v = document.getElementById("intro-video"), over = false;
+  var dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  v.src = "/assets/intro/" + (dark ? "dark" : "light") + "-" + (innerHeight > innerWidth ? "9x16" : "16x9") + ".mp4";
+  function done() {
+    if (over) return; over = true;
+    try { sessionStorage.setItem("introSeen", "1"); } catch (e) {}
+    box.classList.add("intro-out");
+    setTimeout(function () { root.classList.remove("intro"); box.remove(); }, 400);
+  }
+  v.addEventListener("ended", done);
+  v.addEventListener("error", done);
+  document.getElementById("intro-skip").addEventListener("click", done);
+  var p = v.play(); if (p && p.catch) p.catch(done);
+  setTimeout(done, 15000);
+})();
+</script>
 <header class="site-head"><div class="wrap head-row">
 <a class="logo" href="{{ t.home }}"><img class="logo-mark" src="/assets/apple-touch-icon.png" alt="" width="40" height="40">MyTragoudia<span>.GR</span></a>
 <nav aria-label="{{ t.mainNav }}">

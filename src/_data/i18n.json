@@ -46,7 +46,8 @@
     "nlInvalid": "Γράψε ένα σωστό email.",
     "switchText": "EN",
     "switchLabel": "English version",
-    "switchLang": "en"
+    "switchLang": "en",
+    "skip": "Παράλειψη"
   },
   "en": {
     "tagline": "A few friends, one laptop and a lot of love for music.",
@@ -95,6 +96,7 @@
     "nlInvalid": "Enter a valid email.",
     "switchText": "ΕΛ",
     "switchLabel": "Ελληνική έκδοση",
-    "switchLang": "el"
+    "switchLang": "el",
+    "skip": "Skip"
   }
 }
