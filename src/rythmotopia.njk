@@ -1,0 +1,26 @@
+---
+layout: rythmotopia.njk
+permalink: /rythmotopia/
+---
+<section class="wrap page-head"><p class="eyebrow">Ψυχαγωγία & Μουσική</p><h1>Rythmotopia</h1></section>
+<section class="wrap prose">
+<p class="lead">Η Rythmotopia είναι το project μας για μουσική και ψυχαγωγία. Κάτω απ' αυτήν φτιάχνουμε τραγούδια, βίντεο κι ό,τι άλλο μας διασκεδάζει.</p>
+</section>
+<section class="wrap block">
+<h2>Επικοινωνία</h2>
+<div class="contact-card">
+<span class="mono small">Email</span>
+<a class="email" id="email" href="mailto:info@rythmotopia.com">info@rythmotopia.com</a>
+<button class="btn" type="button" id="copy-email">Αντιγραφή</button>
+<span class="small muted" id="copy-status" role="status"></span>
+</div>
+</section>
+<script>
+document.getElementById("copy-email").addEventListener("click", function () {
+  var el = document.getElementById("email"), s = document.getElementById("copy-status");
+  function sel() { var r = document.createRange(); r.selectNodeContents(el); var w = getSelection(); w.removeAllRanges(); w.addRange(r); s.textContent = "Επιλέχθηκε. Πάτα Ctrl+C / Cmd+C."; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(el.textContent.trim()).then(function () { s.textContent = "Αντιγράφηκε."; }, sel);
+  } else { sel(); }
+});
+</script>
