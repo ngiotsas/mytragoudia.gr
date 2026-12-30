@@ -32,6 +32,7 @@
     if (over) return; over = true;
     try { sessionStorage.setItem("introSeen", "1"); } catch (e) {}
     box.classList.add("intro-out");
+    document.dispatchEvent(new Event("introdone"));
     setTimeout(function () { root.classList.remove("intro"); box.remove(); }, 400);
   }
   v.addEventListener("ended", done);
