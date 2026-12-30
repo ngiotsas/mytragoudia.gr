@@ -1,19 +1,19 @@
 {%- set t = i18n[locale] -%}
-<form class="contact-form" action="https://formsubmit.co/{{ site.email }}" method="post" novalidate data-contact data-sending="{{ t.cfSending }}" data-done="{{ t.cfDone }}" data-failed="{{ t.cfFailed }}" data-invalid="{{ t.cfInvalid }}">
-<input type="hidden" name="_subject" value="Μήνυμα απ' τη φόρμα του {{ site.name }}">
-<input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_template" value="table">
+<form class="contact-form" action="https://api.web3forms.com/submit" method="post" novalidate data-contact data-sending="{{ t.cfSending }}" data-done="{{ t.cfDone }}" data-failed="{{ t.cfFailed }}" data-invalid="{{ t.cfInvalid }}">
+<input type="hidden" name="access_key" value="c69b9484-a14b-49c2-84f4-abe6781851f6">
+<input type="hidden" name="subject" value="Μήνυμα απ' τη φόρμα του {{ site.name }}">
+<input type="hidden" name="from_name" value="{{ site.name }}">
 <label><span class="mono small">{{ t.cfName }}</span><input name="name" type="text" autocomplete="name" maxlength="100" required></label>
 <label><span class="mono small">Email</span><input name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required></label>
 <label><span class="mono small">{{ t.cfMessage }}</span><textarea name="message" rows="6" maxlength="5000" required></textarea></label>
-<label class="hp" aria-hidden="true">Website<input name="_honey" type="text" tabindex="-1" autocomplete="off"></label>
+<label class="hp" aria-hidden="true">Website<input name="botcheck" type="text" tabindex="-1" autocomplete="off"></label>
 <button class="btn primary" type="submit">{{ t.cfSend }}</button>
 <p class="small form-status" role="status" data-contact-status></p>
 <p class="small muted">{{ t.cfNote }} <a href="{{ t.privacyUrl }}#contact-form">{{ t.cfNoteLink }}</a>.</p>
 </form>
 <script>
 (function () {
-  // The message goes to FormSubmit, which emails it to us; nothing is kept in the browser.
+  // The message goes to Web3Forms, which emails it to us; nothing is kept in the browser.
   var form = document.querySelector("[data-contact]"), btn = form.querySelector("button"), status = form.querySelector("[data-contact-status]");
   var fields = form.querySelectorAll("input[required], textarea");
   function say(msg, bad) { status.textContent = msg; status.classList.toggle("is-error", !!bad); }
@@ -23,10 +23,10 @@
     fields.forEach(function (f) { var ok = f.value.trim() && f.checkValidity(); f.setAttribute("aria-invalid", ok ? "false" : "true"); if (!ok && !first) first = f; });
     if (first) { say(form.dataset.invalid, true); first.focus(); return; }
     btn.disabled = true; say(form.dataset.sending);
-    fetch(form.action.replace("formsubmit.co/", "formsubmit.co/ajax/"), { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) })
+    fetch(form.action, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) })
       .then(function (r) { return r.json().catch(function () { return {}; }); })
       .then(function (res) {
-        if (String(res.success) === "true") { form.reset(); say(form.dataset.done); }
+        if (res.success === true) { form.reset(); say(form.dataset.done); }
         else say(form.dataset.failed, true);
       })
       .catch(function () { say(form.dataset.failed, true); })
