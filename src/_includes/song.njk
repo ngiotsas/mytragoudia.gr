@@ -47,3 +47,11 @@ layout: base.njk
 {%- endif %}
 <p class="back"><a href="{{ t.lyricsUrl }}">{{ t.allLyrics }}</a></p>
 </section>
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org",
+  "@type": "MusicComposition",
+  "name": title,
+  "url": site.url + page.url,
+  "inLanguage": lang or locale,
+  "lyricist": { "@id": site.url + "/#group" }
+} | dump | safe }}</script>

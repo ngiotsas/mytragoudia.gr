@@ -48,6 +48,8 @@
     "switchLabel": "English version",
     "switchLang": "en",
     "skip": "Παράλειψη",
+    "homeTitle": "Τραγούδια, ριμίξ και στίχοι",
+    "ogLocale": "el_GR",
     "videoPause": "Παύση βίντεο",
     "videoPlay": "Συνέχεια βίντεο"
   },
@@ -100,6 +102,8 @@
     "switchLabel": "Ελληνική έκδοση",
     "switchLang": "el",
     "skip": "Skip",
+    "homeTitle": "Songs, remixes and lyrics",
+    "ogLocale": "en_US",
     "videoPause": "Pause video",
     "videoPlay": "Play video"
   }
