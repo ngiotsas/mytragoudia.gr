@@ -8,6 +8,7 @@
 {%- set elUrl = page.url if locale == "el" else page.url | altUrl(locale) -%}
 <title>{{ fullTitle }}</title>
 <meta name="description" content="{{ description or t.tagline }}">
+<meta name="keywords" content="{% if title and tags %}{{ title }}, {% endif %}{{ t.keywords }}">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
 <link rel="alternate" hreflang="{{ locale }}" href="{{ site.url }}{{ page.url }}">
 <link rel="alternate" hreflang="{{ t.switchLang }}" href="{{ site.url }}{{ page.url | altUrl(locale) }}">
