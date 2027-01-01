@@ -95,7 +95,8 @@
 <div class="wrap foot-row">
 <p><strong>{{ site.name }}</strong><br>{{ t.tagline }}</p>
 <nav aria-label="{{ t.footNav }}">{% for item in t.nav %}<a href="{{ item.url }}">{{ item.label }}</a>{% endfor %}</nav>
-<p class="foot-meta"><span class="foot-social"><a href="{{ site.youtube.url }}" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">{% include "icons/youtube.svg" %}</a>{% for s in site.socials %}<a href="{{ s.url }}" target="_blank" rel="noopener" aria-label="{{ s.name }}" title="{{ s.name }}">{% include "icons/" + s.icon + ".svg" %}</a>{% endfor %}</span><a class="small" href="{{ t.privacyUrl }}">{{ t.privacy }}</a><a class="small" href="{{ t.accessibilityUrl }}">{{ t.accessibility }}</a><span class="mono small">© {% year %} mytragoudia.gr</span></p></div></footer>
+<p class="foot-meta"><span class="foot-social"><a href="{{ site.youtube.url }}" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">{% include "icons/youtube.svg" %}</a>{% for s in site.socials %}<a href="{{ s.url }}" target="_blank" rel="noopener" aria-label="{{ s.name }}" title="{{ s.name }}">{% include "icons/" + s.icon + ".svg" %}</a>{% endfor %}</span><a class="small" href="{{ t.privacyUrl }}">{{ t.privacy }}</a><a class="small" href="{{ t.accessibilityUrl }}">{{ t.accessibility }}</a><span class="mono small">© <span id="year">{% year %}</span> mytragoudia.gr</span></p></div></footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 <script>
 (function () {
   // MyTragoudia.GR Members: the email goes straight to Kit and nothing is kept in the browser.
